@@ -1,6 +1,5 @@
-import { by_pixel, table } from "util";
-
-import { Sprite4Way } from "factorio:prototype";
+import type { Sprite4Way } from "factorio:prototype";
+import { by_pixel, table } from "node:util";
 
 const layers = {
     layers: [
@@ -26,7 +25,9 @@ const layers = {
 declare function make_4way_animation_from_spritesheet(input: unknown): Sprite4Way;
 const sprites = make_4way_animation_from_spritesheet(layers);
 
-const scanner = table.deepcopy(data.raw["constant-combinator"]["constant-combinator"])!;
+const scanner = table.deepcopy(
+    data.raw["constant-combinator"]["constant-combinator"] as data.Prototype
+)!;
 scanner.name = "ghost-scanner";
 scanner.icon = "__GhostScanner4__/graphics/icons/ghost-scanner.png";
 scanner.icon_size = 32;
