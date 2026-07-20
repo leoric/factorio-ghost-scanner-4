@@ -1,4 +1,6 @@
 import type { Sprite4Way } from "factorio:prototype";
+
+// eslint-disable-next-line import/order
 import { by_pixel, table } from "util";
 
 const layers = {

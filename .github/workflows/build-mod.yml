@@ -2,7 +2,7 @@ name: Build Mod
 
 on:
     push:
-        tags: ['v*'] # <-- Triggers the release when you push a version tag
+        tags: ["v*"] # <-- Triggers the release when you push a version tag
     workflow_dispatch: {}
 
 jobs:
