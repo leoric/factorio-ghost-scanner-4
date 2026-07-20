@@ -1,6 +1,5 @@
+import type { Sprite4Way } from "factorio:prototype";
 import { by_pixel, table } from "util";
-
-import { Sprite4Way } from "factorio:prototype";
 
 const layers = {
     layers: [
